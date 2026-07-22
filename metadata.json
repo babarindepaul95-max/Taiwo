@@ -1,0 +1,6 @@
+{
+  "name": "Healthopedia Home Care LTD",
+  "description": "Premier Elderly Care Home, Caregiving Academy & Mobile Healthcare Services in Akure, Ondo State, Nigeria.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
